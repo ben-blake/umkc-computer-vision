@@ -10,6 +10,14 @@ octave-workspace
 # macOS
 .DS_Store
 
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
 # Local-only data. datasets/ holds full downloads (e.g. all 45 classes of
 # NWPU-RESISC45); each homework folder checks in only the subset it uses.
 /datasets/
