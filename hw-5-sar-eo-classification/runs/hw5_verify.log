@@ -1,4 +1,4 @@
-hw5_verify started 10-Dec-2026 12:57:40
+hw5_verify started 10-Dec-2026 13:46:30
 --- data and the common test conditions ---
 456,716 SAR/EO pairs with the class counts of the challenge                    PASS
 SAR 56x56 and EO 32x32 for every pair                                          PASS
@@ -10,6 +10,7 @@ val manifest lists exactly the val chips                                       P
 20 random pairs reread from the PNG files match hw5_data.mat                   PASS
 chips in one duplicate group are identical                                     PASS
 duplicate groups agree with unique(rows) on 2000 random chips                  PASS
+no test or validation chip is identical to a training chip                     PASS
 
 --- network and training recipe ---
 64x64x2 -> 32x32x16 -> 16x16x32 -> 8x8x64 -> 10, as in the course TinyVGG      PASS
@@ -36,4 +37,4 @@ Fisherface: the 9 directions solve Sb a = lambda Sw a on the joint vectors     P
 --- results reproduce ---
 24 runs: predictions, accuracies and disjoint training sets reproduce          PASS
 Q1 confusion matrices: 500 test chips, 50 per class                            PASS
-hw5_verify finished 10-Dec-2026 12:58:28
+hw5_verify finished 10-Dec-2026 13:47:40

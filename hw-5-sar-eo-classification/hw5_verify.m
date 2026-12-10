@@ -63,6 +63,10 @@ chk(all(sar(:, :, members) == sar(:, :, members(1)), "all"), "chips in one dupli
 r = randperm(n, 2000);
 [~, ~, u] = unique(reshape(sar(:, :, r), [], numel(r))', "rows");
 chk(isequal(u == u', g(r) == g(r)'), "duplicate groups agree with unique(rows) on 2000 random chips");
+isTr = T.split == "train" & ~T.dropTrain;
+held = T.split ~= "train";
+chk(~any(ismember(T.sarGroup(held), T.sarGroup(isTr))) && ~any(ismember(T.pairGroup(held), T.pairGroup(isTr))), ...
+    "no test or validation chip is identical to a training chip");
 
 fprintf("\n--- network and training recipe ---\n");
 net = getTinyVGG([64 64 2], 10, Seed=1);
