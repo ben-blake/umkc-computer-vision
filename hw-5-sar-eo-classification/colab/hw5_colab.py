@@ -18,6 +18,11 @@ level, because imresize's compiled resampler adds the kernel terms in an
 order that neither a matrix product nor a loop over the taps reproduces
 exactly; MATLAB's own double-precision matrix model of imresize misses
 the same way, 6 of 12.5 million pixels on 4000 real chips.
+
+Run as a script it trains every configuration of Q1 and Q3 with seeds 0 to
+4 and then the embedding test of Table 3.3 (embedding_test). The output of
+the runs reported is in hw5_colab_log.txt; hw5_colab_summary.py turns it
+into the means, standard deviations and paired t-tests of the report.
 """
 
 import contextlib
@@ -292,6 +297,37 @@ def run_spec(D, X64, name, modality="both", purge=False, init=None, **opts):
     return R
 
 
+def embedding_test(D, X64, seeds):
+    """Table 3.3: 1-NN in the L2-normalized fc2 embedding against a gallery
+    of up to 2000 training chips per class, with and without the gallery
+    chips of the test chip's own track, for the Q1 network, PK sampling
+    alone and PK with the class-positive triplet loss."""
+    label, track, split = D["label"], D["track"], D["split"]
+    labels = torch.tensor(label)
+    trIdx = np.flatnonzero((split == "train") & ~D["dropTrain"])
+    rs = np.random.RandomState(0)
+    gallery = np.concatenate([rs.permutation(trIdx[label[trIdx] == c])[:2000] for c in range(10)])
+    testIdx = np.flatnonzero(split == "test")
+    valIdx = torch.tensor(np.flatnonzero(split == "val"))
+    key = label * 1_000_000 + track
+    same = torch.tensor(key[testIdx][:, None] == key[gallery][None, :])
+    yTest, yG = labels[testIdx], labels[gallery]
+    configs = [("q1_both", {}), ("q3_pk", dict(Sampling="pk")),
+               ("q3_pk_triplet", dict(Sampling="pk", TripletWeight=0.5, Margin=0.2, TripletPositive="class"))]
+    for s in seeds:
+        for stem, o in configs:
+            m = train(X64, labels, train_indices(D), valIdx, track=torch.tensor(track), Verbose=False, Seed=s, **o)
+            pT, _, eT = predict(m["net"], X64[torch.tensor(testIdx, device=dev)], m["norm"], m["toClass"], embed=True)
+            _, _, eG = predict(m["net"], X64[torch.tensor(gallery, device=dev)], m["norm"], m["toClass"], embed=True)
+            Dist = torch.cdist(eT.float(), eG.float()).cpu()
+            a_soft = float((pT.argmax(1).cpu() == yTest).double().mean())
+            a_all = float((yG[Dist.argmin(1)] == yTest).double().mean())
+            Dist[same] = float("inf")
+            a_other = float((yG[Dist.argmin(1)] == yTest).double().mean())
+            print(f"emb_{stem}_s{s}: softmax {100 * a_soft:.2f}%, 1-NN {100 * a_all:.2f}%, "
+                  f"1-NN other vehicles {100 * a_other:.2f}%")
+
+
 def q1_specs(seeds):
     out = []
     for s in seeds:
@@ -329,3 +365,4 @@ if __name__ == "__main__":
             results[name] = run_spec(D, X64, name, Verbose=False, **o)
         y = D["label"][D["split"] == "test"]
         print(f"{name}: test {100 * np.mean(results[name]['predTest'] == y):.1f}%")
+    embedding_test(D, X64, range(5))

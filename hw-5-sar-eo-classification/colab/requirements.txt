@@ -1,0 +1,5 @@
+# The Colab runtime the five-seed runs used (Python 3.13.18, Tesla T4).
+torch==2.14.1
+numpy==2.4.6
+scipy==1.16.3
+pillow==13.0.0
