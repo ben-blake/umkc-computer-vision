@@ -104,7 +104,7 @@ assert(all(nClassPerTarget == 1), "hw5_train_cnn:target", ...
 toClass = single(full(sparse(1:nTarget, classOf, 1, nTarget, nClass)));   % T-by-10
 
 inputs = @(idx) hw5_inputs(D.sar(:, :, idx), D.eo(:, :, idx), cfg.inputSize, opts.Modality);
-norm = iNormalization(D, trainIdx, inputs);
+norm = iNormalization(trainIdx, inputs);
 Xval = inputs(valIdx);
 if isempty(opts.InitialNet)
     net = getTinyVGG([cfg.inputSize size(Xval, 3)], nTarget, Seed=opts.Seed);
@@ -231,7 +231,7 @@ v.ce = -mean(log(max(p(sub2ind(size(p), (1:numel(y))', y)), 1e-30)));
 v.acc = mean(pred == y);
 end
 
-function norm = iNormalization(D, trainIdx, inputs)
+function norm = iNormalization(trainIdx, inputs)
 % Mean and standard deviation of every channel over the training chips at
 % the network's input size, accumulated in blocks as
 % tinyvgg_normalization.m does.

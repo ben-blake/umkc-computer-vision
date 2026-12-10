@@ -1,4 +1,4 @@
-function specs = hw5_specs(part, chosen)
+function specs = hw5_specs(part)
 %hw5_specs - The network runs of Q1 and Q3
 %   specs = hw5_specs("q1") returns the runs of baseline 1: TinyVGG on
 %   SAR and EO as two channels, on SAR alone and on EO alone, each with
@@ -11,17 +11,12 @@ function specs = hw5_specs(part, chosen)
 %   triplet experiments. specs is a cell array of structures for
 %   hw5_run_queue.
 %
-%   specs = hw5_specs("q3seeds", chosen) returns the PK baseline q3_pk
-%   and the Q3 run named chosen, picked on the validation chips by
-%   hw5_q3_triplet, with the other seeds of cfg.seeds.
-%
 %   See also hw5_run, hw5_run_queue, hw5_q1_cnn, hw5_q3_triplet
 
 %   Homework 5 - experiment list.
 
 arguments
-    part (1,1) string {mustBeMember(part, ["q1" "q3" "q3seeds"])}
-    chosen (1,1) string = ""
+    part (1,1) string {mustBeMember(part, ["q1" "q3"])}
 end
 
 cfg = hw5_config();
@@ -77,17 +72,5 @@ switch part
         t.Margin = cfg.margins(1);
         t.TripletPositive = "class";
         specs{end+1} = struct("name", "q3_pk_triplet_s0", "train", t);
-    case "q3seeds"
-        q3 = hw5_specs("q3");
-        for name = ["q3_pk_s0" chosen]
-            k = find(cellfun(@(x) string(x.name) == name, q3));
-            assert(isscalar(k), "hw5_specs:chosen", "No Q3 run named %s.", name);
-            for seed = cfg.seeds(2:end)
-                spec = q3{k};
-                spec.train.Seed = seed;
-                spec.name = replace(string(spec.name), "_s0", "_s" + seed);
-                specs{end+1} = spec; %#ok<AGROW>
-            end
-        end
 end
 end
