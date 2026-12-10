@@ -1,0 +1,39 @@
+configuration                 n   test mean ± SD       validation  test by seed
+q1_both_track                 5     61.7 ±  0.9     77.4 ±  0.8  [63.0, 62.0, 60.6, 61.0, 61.8]
+q1_both                       5     63.3 ±  1.9     78.8 ±  1.3  [65.2, 64.4, 64.2, 62.4, 60.4]
+q1_sar                        5     47.5 ±  3.1     59.6 ±  1.3  [50.0, 45.4, 46.0, 51.6, 44.6]
+q1_eo                         5     64.1 ±  1.4     79.4 ±  1.9  [63.8, 64.8, 65.8, 64.2, 62.0]
+q1_both_natural               5     56.4 ±  1.6     63.9 ±  3.0  [54.8, 56.8, 57.4, 58.4, 54.8]
+q1_both_purged                5     32.3 ±  1.8     40.8 ±  0.8  [33.8, 33.8, 33.2, 30.0, 30.8]
+q1_sar_from_eo                5     46.9 ±  2.8     57.9 ±  2.3  [50.4, 45.4, 49.4, 44.0, 45.2]
+q3_pk                         5     62.9 ±  1.4     79.3 ±  1.9  [61.2, 63.8, 64.8, 62.6, 62.2]
+q3_split_L2                   5     62.7 ±  2.3     77.2 ±  1.4  [65.0, 60.8, 62.6, 65.0, 60.2]
+q3_split_L4                   5     63.1 ±  1.5     76.2 ±  1.5  [61.0, 63.0, 65.2, 63.6, 62.6]
+q3_triplet_L4_w0.5_m0.5       5     61.9 ±  1.5     76.9 ±  2.0  [59.6, 63.6, 62.4, 61.8, 62.2]
+q3_triplet_L4_w1_m0.2         5     63.4 ±  2.8     77.2 ±  2.1  [61.8, 60.6, 67.6, 64.6, 62.4]
+q3_triplet_L4_w1_m0.5         5     63.2 ±  2.7     76.8 ±  1.2  [64.4, 59.8, 62.4, 67.0, 62.4]
+q3_triplet_class              5     64.0 ±  2.4     77.9 ±  1.8  [62.6, 60.6, 67.0, 64.6, 65.0]
+q3_pk_triplet                 5     63.3 ±  2.3     78.8 ±  1.4  [67.2, 61.6, 61.6, 63.2, 63.0]
+q3_split_L8                   5     62.1 ±  1.9     73.7 ±  1.2  [63.8, 63.4, 63.0, 59.2, 61.2]
+q3_split_L4random             5     63.1 ±  1.0     77.8 ±  1.9  [62.8, 62.4, 62.0, 64.0, 64.2]
+q3_triplet_L4_w0.5_m0.2       5     63.3 ±  1.7     77.9 ±  1.8  [65.8, 63.6, 63.0, 61.2, 62.8]
+
+q1_both vs q1_sar (seeds [0, 1, 2, 3, 4]): 63.3 vs 47.5, mean difference +15.8, paired t p = 0.00039
+q1_both vs q1_eo (seeds [0, 1, 2, 3, 4]): 63.3 vs 64.1, mean difference -0.8, paired t p = 0.255
+q1_eo vs q1_sar (seeds [0, 1, 2, 3, 4]): 64.1 vs 47.5, mean difference +16.6, paired t p = 0.00034
+q1_both_track vs q1_both (seeds [0, 1, 2, 3, 4]): 61.7 vs 63.3, mean difference -1.6, paired t p = 0.122
+q1_both_natural vs q1_both (seeds [0, 1, 2, 3, 4]): 56.4 vs 63.3, mean difference -6.9, paired t p = 0.003
+q1_both_purged vs q1_both (seeds [0, 1, 2, 3, 4]): 32.3 vs 63.3, mean difference -31.0, paired t p = 2.92e-07
+q1_sar_from_eo vs q1_sar (seeds [0, 1, 2, 3, 4]): 46.9 vs 47.5, mean difference -0.6, paired t p = 0.746
+q3_pk vs q1_both (seeds [0, 1, 2, 3, 4]): 62.9 vs 63.3, mean difference -0.4, paired t p = 0.704
+q3_split_L2 vs q3_pk (seeds [0, 1, 2, 3, 4]): 62.7 vs 62.9, mean difference -0.2, paired t p = 0.891
+q3_split_L4 vs q3_pk (seeds [0, 1, 2, 3, 4]): 63.1 vs 62.9, mean difference +0.2, paired t p = 0.629
+q3_split_L8 vs q3_pk (seeds [0, 1, 2, 3, 4]): 62.1 vs 62.9, mean difference -0.8, paired t p = 0.463
+q3_split_L4 vs q3_split_L4random (seeds [0, 1, 2, 3, 4]): 63.1 vs 63.1, mean difference +0.0, paired t p = 1
+q3_triplet_L4_w0.5_m0.2 vs q3_split_L4 (seeds [0, 1, 2, 3, 4]): 63.3 vs 63.1, mean difference +0.2, paired t p = 0.885
+q3_triplet_L4_w0.5_m0.5 vs q3_split_L4 (seeds [0, 1, 2, 3, 4]): 61.9 vs 63.1, mean difference -1.2, paired t p = 0.118
+q3_triplet_L4_w1_m0.2 vs q3_split_L4 (seeds [0, 1, 2, 3, 4]): 63.4 vs 63.1, mean difference +0.3, paired t p = 0.708
+q3_triplet_L4_w1_m0.5 vs q3_split_L4 (seeds [0, 1, 2, 3, 4]): 63.2 vs 63.1, mean difference +0.1, paired t p = 0.937
+q3_triplet_class vs q3_split_L4 (seeds [0, 1, 2, 3, 4]): 64.0 vs 63.1, mean difference +0.9, paired t p = 0.359
+q3_pk_triplet vs q3_pk (seeds [0, 1, 2, 3, 4]): 63.3 vs 62.9, mean difference +0.4, paired t p = 0.815
+q3_triplet_L4_w1_m0.5 vs q3_pk (seeds [0, 1, 2, 3, 4]): 63.2 vs 62.9, mean difference +0.3, paired t p = 0.869

@@ -1,0 +1,120 @@
+# Output of the Colab T4 runs (colab/hw5_colab.py), as printed by the notebook.
+# Session 1, 10 Dec 2026. The runtime was reset before the Q3 runs finished;
+# the runs missing here were trained in session 2 (below).
+q1_both_track_s0: best epoch 24, validation 78.60%, test 63.00% (error 37.00%), 68 s
+q1_both_s0: best epoch 18, validation 79.40%, test 65.20% (error 34.80%), 68 s
+q1_sar_s0: best epoch 26, validation 59.80%, test 50.00% (error 50.00%), 70 s
+q1_eo_s0: best epoch 30, validation 81.20%, test 63.80% (error 36.20%), 67 s
+q1_both_natural_s0: best epoch 29, validation 67.80%, test 54.80% (error 45.20%), 65 s
+q1_both_purged_s0: best epoch 12, validation 41.80%, test 33.80% (error 66.20%), 66 s
+q1_sar_from_eo_s0: best epoch 16, validation 56.20%, test 50.40% (error 49.60%), 66 s
+q1_both_s1: best epoch 14, validation 78.60%, test 64.40% (error 35.60%), 67 s
+q1_sar_s1: best epoch 13, validation 61.00%, test 45.40% (error 54.60%), 66 s
+q1_eo_s1: best epoch 19, validation 80.00%, test 64.80% (error 35.20%), 67 s
+q1_both_natural_s1: best epoch 29, validation 62.20%, test 56.80% (error 43.20%), 65 s
+q1_both_purged_s1: best epoch 21, validation 41.20%, test 33.80% (error 66.20%), 67 s
+q1_both_track_s1: best epoch 30, validation 76.60%, test 62.00% (error 38.00%), 68 s
+q1_sar_from_eo_s1: best epoch 8, validation 55.60%, test 45.40% (error 54.60%), 66 s
+q1_both_s2: best epoch 25, validation 80.60%, test 64.20% (error 35.80%), 67 s
+q1_sar_s2: best epoch 27, validation 59.80%, test 46.00% (error 54.00%), 66 s
+q1_eo_s2: best epoch 21, validation 79.00%, test 65.80% (error 34.20%), 66 s
+q1_both_natural_s2: best epoch 28, validation 61.00%, test 57.40% (error 42.60%), 65 s
+q1_both_purged_s2: best epoch 8, validation 40.00%, test 33.20% (error 66.80%), 66 s
+q1_both_track_s2: best epoch 20, validation 77.60%, test 60.60% (error 39.40%), 68 s
+q1_sar_from_eo_s2: best epoch 17, validation 61.40%, test 49.40% (error 50.60%), 68 s
+q1_both_s3: best epoch 23, validation 77.00%, test 62.40% (error 37.60%), 67 s
+q1_sar_s3: best epoch 11, validation 57.40%, test 51.60% (error 48.40%), 68 s
+q1_eo_s3: best epoch 29, validation 80.60%, test 64.20% (error 35.80%), 67 s
+q1_both_natural_s3: best epoch 29, validation 66.40%, test 58.40% (error 41.60%), 66 s
+q1_both_purged_s3: best epoch 20, validation 41.00%, test 30.00% (error 70.00%), 66 s
+q1_both_track_s3: best epoch 20, validation 77.60%, test 61.00% (error 39.00%), 67 s
+q1_sar_from_eo_s3: best epoch 27, validation 59.00%, test 44.00% (error 56.00%), 66 s
+q1_both_s4: best epoch 22, validation 78.20%, test 60.40% (error 39.60%), 66 s
+q1_sar_s4: best epoch 10, validation 59.80%, test 44.60% (error 55.40%), 65 s
+q1_eo_s4: best epoch 16, validation 76.40%, test 62.00% (error 38.00%), 65 s
+q1_both_natural_s4: best epoch 24, validation 62.20%, test 54.80% (error 45.20%), 65 s
+q1_both_purged_s4: best epoch 26, validation 39.80%, test 30.80% (error 69.20%), 66 s
+q1_both_track_s4: best epoch 23, validation 76.80%, test 61.80% (error 38.20%), 67 s
+# q1_sar_from_eo_s4: its output line was not received before the reset; rerun in session 2
+# Q3 appearance labels: PCA on 14738 chips x 8 views, 16 directions keep 36.7% of the variance;
+# L = 4: leaf sizes 1122 to 726548 views; a flip or rotation changes the leaf of 58.8% of the chips
+q3_pk_s0: best epoch 29, validation 81.20%, test 61.20% (error 38.80%), 801 s
+q3_split_L2_s0: best epoch 12, validation 79.00%, test 65.00% (error 35.00%), 684 s
+q3_split_L4_s0: best epoch 16, validation 78.00%, test 61.00% (error 39.00%), 354 s
+# (the first three Q3 runs were slow because of a sampler that shuffled whole pools; fixed for the rest)
+# q3_split_L8_s0, q3_split_L4random_s0, q3_triplet_L4_w0.5_m0.2_s0: output lines lost; rerun in session 2
+q3_triplet_L4_w0.5_m0.5_s0: best epoch 10, validation 74.60%, test 59.60% (error 40.40%), 88 s
+q3_triplet_L4_w1_m0.2_s0: best epoch 10, validation 79.40%, test 61.80% (error 38.20%), 88 s
+q3_triplet_L4_w1_m0.5_s0: best epoch 29, validation 78.00%, test 64.40% (error 35.60%), 88 s
+q3_triplet_class_s0: best epoch 25, validation 80.60%, test 62.60% (error 37.40%), 89 s
+q3_pk_triplet_s0: best epoch 23, validation 78.60%, test 67.20% (error 32.80%), 83 s
+q3_pk_s1: best epoch 28, validation 77.20%, test 63.80% (error 36.20%), 77 s
+q3_split_L2_s1: best epoch 20, validation 78.40%, test 60.80% (error 39.20%), 82 s
+q3_split_L4_s1: best epoch 20, validation 74.80%, test 63.00% (error 37.00%), 83 s
+q3_split_L8_s1: best epoch 19, validation 75.20%, test 63.40% (error 36.60%), 86 s
+q3_split_L4random_s1: best epoch 30, validation 80.40%, test 62.40% (error 37.60%), 84 s
+q3_triplet_L4_w0.5_m0.2_s1: best epoch 20, validation 75.80%, test 63.60% (error 36.40%), 91 s
+q3_triplet_L4_w0.5_m0.5_s1: best epoch 20, validation 75.80%, test 63.60% (error 36.40%), 89 s
+q3_triplet_L4_w1_m0.2_s1: best epoch 20, validation 77.40%, test 60.60% (error 39.40%), 88 s
+q3_triplet_L4_w1_m0.5_s1: best epoch 24, validation 74.80%, test 59.80% (error 40.20%), 89 s
+q3_triplet_class_s1: best epoch 29, validation 77.60%, test 60.60% (error 39.40%), 88 s
+q3_pk_triplet_s1: best epoch 22, validation 77.80%, test 61.60% (error 38.40%), 82 s
+q3_pk_s2: best epoch 21, validation 79.20%, test 64.80% (error 35.20%), 75 s
+q3_split_L2_s2: best epoch 30, validation 76.40%, test 62.60% (error 37.40%), 79 s
+q3_split_L4_s2: best epoch 20, validation 74.40%, test 65.20% (error 34.80%), 79 s
+q3_split_L8_s2: best epoch 11, validation 73.00%, test 63.00% (error 37.00%), 79 s
+q3_split_L4random_s2: best epoch 22, validation 76.60%, test 62.00% (error 38.00%), 79 s
+q3_triplet_L4_w0.5_m0.2_s2: best epoch 24, validation 78.80%, test 63.00% (error 37.00%), 88 s
+q3_triplet_L4_w0.5_m0.5_s2: best epoch 22, validation 77.20%, test 62.40% (error 37.60%), 86 s
+q3_triplet_L4_w1_m0.2_s2: best epoch 13, validation 77.40%, test 67.60% (error 32.40%), 87 s
+q3_triplet_L4_w1_m0.5_s2: best epoch 27, validation 76.80%, test 62.40% (error 37.60%), 87 s
+q3_triplet_class_s2: best epoch 13, validation 78.00%, test 67.00% (error 33.00%), 87 s
+q3_pk_triplet_s2: best epoch 9, validation 80.40%, test 61.60% (error 38.40%), 82 s
+q3_pk_s3: best epoch 26, validation 77.60%, test 62.60% (error 37.40%), 76 s
+q3_split_L2_s3: best epoch 30, validation 76.00%, test 65.00% (error 35.00%), 80 s
+q3_split_L4_s3: best epoch 20, validation 76.80%, test 63.60% (error 36.40%), 80 s
+q3_split_L8_s3: best epoch 21, validation 74.80%, test 59.20% (error 40.80%), 79 s
+q3_split_L4random_s3: best epoch 21, validation 75.60%, test 64.00% (error 36.00%), 80 s
+q3_triplet_L4_w0.5_m0.2_s3: best epoch 26, validation 78.60%, test 61.20% (error 38.80%), 87 s
+q3_triplet_L4_w0.5_m0.5_s3: best epoch 28, validation 80.00%, test 61.80% (error 38.20%), 87 s
+# Session 2, 10 Dec 2026, a new runtime: data, inputs and appearance labels rebuilt with the same
+# fingerprints (PCA 36.7%, L = 4 leaf sizes 1122 to 726548, 58.8% of chips change leaf).
+# q1_eo_s4 was retrained only to start q1_sar_from_eo_s4 from it; the table keeps session 1's q1_eo_s4.
+# q1_eo_s4 (session 2): best epoch 30, validation 79.40%, test 65.00% (error 35.00%), 64 s
+q1_sar_from_eo_s4: best epoch 10, validation 57.40%, test 45.20% (error 54.80%), 63 s
+q3_split_L8_s0: best epoch 24, validation 73.20%, test 63.80% (error 36.20%), 75 s
+q3_split_L4random_s0: best epoch 24, validation 77.60%, test 62.80% (error 37.20%), 77 s
+q3_triplet_L4_w0.5_m0.2_s0: best epoch 14, validation 80.00%, test 65.80% (error 34.20%), 85 s
+q3_triplet_L4_w1_m0.2_s3: best epoch 25, validation 73.80%, test 64.60% (error 35.40%), 85 s
+q3_triplet_L4_w1_m0.5_s3: best epoch 12, validation 77.00%, test 67.00% (error 33.00%), 86 s
+q3_triplet_class_s3: best epoch 15, validation 75.40%, test 64.60% (error 35.40%), 87 s
+q3_pk_triplet_s3: best epoch 30, validation 77.20%, test 63.20% (error 36.80%), 87 s
+q3_pk_s4: best epoch 29, validation 81.20%, test 62.20% (error 37.80%), 78 s
+q3_split_L2_s4: best epoch 30, validation 76.40%, test 60.20% (error 39.80%), 81 s
+q3_split_L4_s4: best epoch 26, validation 76.80%, test 62.60% (error 37.40%), 78 s
+q3_split_L8_s4: best epoch 20, validation 72.40%, test 61.20% (error 38.80%), 76 s
+q3_split_L4random_s4: best epoch 18, validation 79.00%, test 64.20% (error 35.80%), 78 s
+q3_triplet_L4_w0.5_m0.2_s4: best epoch 23, validation 76.40%, test 62.80% (error 37.20%), 88 s
+q3_triplet_L4_w0.5_m0.5_s4: best epoch 21, validation 76.80%, test 62.20% (error 37.80%), 89 s
+q3_triplet_L4_w1_m0.2_s4: best epoch 27, validation 77.80%, test 62.40% (error 37.60%), 87 s
+q3_triplet_L4_w1_m0.5_s4: best epoch 27, validation 77.60%, test 62.40% (error 37.60%), 87 s
+q3_triplet_class_s4: best epoch 27, validation 78.00%, test 65.00% (error 35.00%), 89 s
+q3_pk_triplet_s4: best epoch 29, validation 80.20%, test 63.00% (error 37.00%), 87 s
+# Embedding test (hw5_q3_triplet.m, Table 3.2), seeds 0 to 4; 1-NN against a gallery of up to 2000 training chips per class:
+emb_q1_both_s0: softmax 66.20%, 1-NN 61.60%, 1-NN other vehicles 32.20%
+emb_q3_pk_s0: softmax 64.00%, 1-NN 59.60%, 1-NN other vehicles 27.80%
+emb_q3_pk_triplet_s0: softmax 63.00%, 1-NN 61.80%, 1-NN other vehicles 50.80%
+emb_q1_both_s1: softmax 62.60%, 1-NN 61.40%, 1-NN other vehicles 32.60%
+emb_q3_pk_s1: softmax 62.00%, 1-NN 61.40%, 1-NN other vehicles 33.60%
+emb_q3_pk_triplet_s1: softmax 61.20%, 1-NN 61.60%, 1-NN other vehicles 43.80%
+emb_q1_both_s2: softmax 62.60%, 1-NN 62.40%, 1-NN other vehicles 33.80%
+emb_q3_pk_s2: softmax 63.00%, 1-NN 62.40%, 1-NN other vehicles 32.40%
+emb_q3_pk_triplet_s2: softmax 64.60%, 1-NN 63.80%, 1-NN other vehicles 51.80%
+emb_q1_both_s3: softmax 63.00%, 1-NN 61.80%, 1-NN other vehicles 31.00%
+emb_q3_pk_s3: softmax 63.60%, 1-NN 60.40%, 1-NN other vehicles 30.00%
+emb_q3_pk_triplet_s3: softmax 62.80%, 1-NN 63.20%, 1-NN other vehicles 42.20%
+emb_q1_both_s4: softmax 63.00%, 1-NN 61.80%, 1-NN other vehicles 31.80%
+emb_q3_pk_s4: softmax 61.00%, 1-NN 59.00%, 1-NN other vehicles 26.60%
+emb_q3_pk_triplet_s4: softmax 65.00%, 1-NN 62.40%, 1-NN other vehicles 51.40%
+# Mean ± SD over seeds 0-4, 1-NN other vehicles: Q1 32.3 ± 1.0, PK 30.1 ± 3.0, PK + class-positive triplet 48.0 ± 4.6;
+# paired t-test PK + triplet vs PK +17.9 points, p = 0.0035; vs Q1 +15.7, p = 0.0011. Softmax: 63.5, 62.7, 63.3 (p = 0.57, 0.88).
