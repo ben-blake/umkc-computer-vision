@@ -94,7 +94,7 @@ The five-seed runs need a GPU. On Colab, upload `colab/hw5_torch.py` and `colab/
 
 ## AI Use Disclosure
 
-Anthropic Claude Code was utilized on this assignment. Its contributions were: writing the MATLAB implementations, the PyTorch port and the verification script, running the experiments, generating the figures, and drafting the report text. I set the direction, chose what to test, and reviewed and ran everything before submitting.
+Anthropic Claude Code was utilized on this assignment. Its contributions were: assistance with the MATLAB implementations, the PyTorch port and the verification script, running various experiments, and reviewing the report text. I set the direction, chose what to test, and reviewed and ran everything before submitting.
 
 ## Documentation Referenced
 
