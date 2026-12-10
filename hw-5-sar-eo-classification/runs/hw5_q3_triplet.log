@@ -1,0 +1,35 @@
+hw5_q3_triplet started 10-Dec-2026 05:41:42
+                <strong>name</strong>                <strong>leaves</strong>         <strong>labels</strong>          <strong>weight</strong>    <strong>margin</strong>    <strong>positive</strong>    <strong>bestEpoch</strong>    <strong>valAcc</strong>    <strong>testAcc</strong>
+    <strong>____________________________</strong>    <strong>______</strong>    <strong>_________________</strong>    <strong>______</strong>    <strong>______</strong>    <strong>________</strong>    <strong>_________</strong>    <strong>______</strong>    <strong>_______</strong>
+
+    "q3_pk_s0"                        1       "classes"               0         0      ""             12        0.794      0.624 
+    "q3_split_L2_s0"                  2       "appearance"            0         0      ""             19        0.784      0.598 
+    "q3_split_L4_s0"                  4       "appearance"            0         0      ""             28        0.782       0.62 
+    "q3_split_L8_s0"                  8       "appearance"            0         0      ""             19        0.768       0.61 
+    "q3_split_L4random_s0"            4       "shuffled leaves"       0         0      ""             26        0.772      0.636 
+    "q3_triplet_L4_w0.5_m0.2_s0"      4       "appearance"          0.5       0.2      "target"       15        0.758      0.594 
+    "q3_triplet_L4_w0.5_m0.5_s0"      4       "appearance"          0.5       0.5      "target"       14          0.8      0.632 
+    "q3_triplet_L4_w1_m0.2_s0"        4       "appearance"            1       0.2      "target"        9        0.784      0.612 
+    "q3_triplet_L4_w1_m0.5_s0"        4       "appearance"            1       0.5      "target"       14        0.802      0.618 
+    "q3_triplet_class_s0"             4       "appearance"          0.5       0.2      "class"         9         0.79      0.624 
+    "q3_pk_triplet_s0"                1       "classes"             0.5       0.2      "class"        30         0.77      0.644 
+
+chosen by validation: q3_triplet_L4_w1_m0.5_s0
+Q1 SAR+EO, class-balanced, seed 0: test 65.2%; chosen Q3 run q3_triplet_L4_w1_m0.5_s0: test 61.8%
+                      <strong>pair</strong>                      <strong>onlyA</strong>    <strong>onlyB</strong>       <strong>p</strong>         <strong>pHolm</strong>  
+    <strong>________________________________________</strong>    <strong>_____</strong>    <strong>_____</strong>    <strong>________</strong>    <strong>________</strong>
+
+    "q3_triplet_L4_w1_m0.5_s0 vs q3_pk_s0"       12       15       0.70111           1
+    "q3_triplet_L4_w1_m0.5_s0 vs q1_both_s0"     12       29      0.011508    0.057539
+    "q3_split_L4_s0 vs q3_pk_s0"                 22       24         0.883           1
+    "q3_split_L4_s0 vs q3_split_L4random_s0"     17       25       0.27996     0.83987
+    "q3_pk_triplet_s0 vs q3_pk_s0"               28       18       0.18392      0.7357
+
+q3_triplet_L4_w1_m0.5_s0: test error 38.2% (95% CI 33.9-42.6%)
+per-class test accuracy (%): [66 32 2 100 100 98 0 100 98 22]
+q1_both_s0                   softmax 65.2% | 1-NN embedding 60.6% | 1-NN, other tracks only 28.8% of 500 chips
+q3_pk_s0                     softmax 62.4% | 1-NN embedding 61.8% | 1-NN, other tracks only 34.0% of 500 chips
+q3_split_L4_s0               softmax 62.0% | 1-NN embedding 65.4% | 1-NN, other tracks only 28.8% of 500 chips
+q3_pk_triplet_s0             softmax 64.4% | 1-NN embedding 65.0% | 1-NN, other tracks only 51.6% of 500 chips
+q3_triplet_L4_w1_m0.5_s0     softmax 61.8% | 1-NN embedding 61.4% | 1-NN, other tracks only 35.8% of 500 chips
+hw5_q3_triplet finished 10-Dec-2026 05:42:40

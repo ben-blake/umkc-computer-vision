@@ -1,0 +1,7 @@
+hw5_q3_labels started 10-Dec-2026 00:30:55
+PCA on 14738 chips x 8 views: 16 directions keep 36.8% of the variance
+L = 2: leaf sizes 2244 to 1453096 views; median 1609 tracks per leaf in class 0
+L = 4: leaf sizes 1122 to 726548 views; median 1609 tracks per leaf in class 0
+L = 8: leaf sizes 560 to 363274 views; median 1609 tracks per leaf in class 0
+L = 4: a flip or rotation changes the leaf of 58.8% of the chips
+hw5_q3_labels finished 10-Dec-2026 01:26:08

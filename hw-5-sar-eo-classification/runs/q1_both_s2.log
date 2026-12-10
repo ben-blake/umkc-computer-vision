@@ -1,0 +1,47 @@
+=== q1_both_s2 ===
+train 455063, val 500, test 500
+initial validation CE 2.8036, accuracy 10.60%
+epoch  1 | loss 1.1169 | CE 1.1169 / 1.1154 | accuracy 60.26% / 55.40% | lr 0.001 | 22 s [best]
+epoch  2 | loss 0.6669 | CE 0.6669 / 0.8502 | accuracy 74.33% / 66.80% | lr 0.000997 | 49 s [best]
+epoch  3 | loss 0.5447 | CE 0.5447 / 0.9075 | accuracy 78.87% / 64.20% | lr 0.000989 | 73 s
+epoch  4 | loss 0.4749 | CE 0.4749 / 0.7302 | accuracy 81.86% / 70.80% | lr 0.000976 | 96 s [best]
+epoch  5 | loss 0.4227 | CE 0.4227 / 0.7807 | accuracy 84.19% / 73.80% | lr 0.000958 | 120 s [best]
+epoch  6 | loss 0.3811 | CE 0.3811 / 0.6518 | accuracy 85.91% / 74.80% | lr 0.000936 | 145 s [best]
+epoch  7 | loss 0.3453 | CE 0.3453 / 0.9977 | accuracy 87.27% / 68.20% | lr 0.000908 | 170 s
+epoch  8 | loss 0.3234 | CE 0.3234 / 0.6277 | accuracy 88.14% / 75.60% | lr 0.000877 | 195 s [best]
+epoch  9 | loss 0.3054 | CE 0.3054 / 0.7315 | accuracy 88.62% / 73.00% | lr 0.000841 | 220 s
+epoch 10 | loss 0.2872 | CE 0.2872 / 0.6952 | accuracy 89.34% / 77.40% | lr 0.000803 | 243 s [best]
+=== q1_both_s2 ===
+train 455063, val 500, test 500
+initial validation CE 2.8036, accuracy 10.60%
+epoch  1 | loss 1.1169 | CE 1.1169 / 1.1154 | accuracy 60.26% / 55.40% | lr 0.001 | 32 s [best]
+epoch  2 | loss 0.6669 | CE 0.6669 / 0.8502 | accuracy 74.33% / 66.80% | lr 0.000997 | 58 s [best]
+epoch  3 | loss 0.5447 | CE 0.5447 / 0.9075 | accuracy 78.87% / 64.20% | lr 0.000989 | 83 s
+epoch  4 | loss 0.4749 | CE 0.4749 / 0.7302 | accuracy 81.86% / 70.80% | lr 0.000976 | 112 s [best]
+epoch  5 | loss 0.4227 | CE 0.4227 / 0.7807 | accuracy 84.19% / 73.80% | lr 0.000958 | 158 s [best]
+epoch  6 | loss 0.3811 | CE 0.3811 / 0.6518 | accuracy 85.91% / 74.80% | lr 0.000936 | 198 s [best]
+epoch  7 | loss 0.3453 | CE 0.3453 / 0.9977 | accuracy 87.27% / 68.20% | lr 0.000908 | 222 s
+epoch  8 | loss 0.3234 | CE 0.3234 / 0.6277 | accuracy 88.14% / 75.60% | lr 0.000877 | 244 s [best]
+epoch  9 | loss 0.3054 | CE 0.3054 / 0.7315 | accuracy 88.62% / 73.00% | lr 0.000841 | 268 s
+epoch 10 | loss 0.2872 | CE 0.2872 / 0.6952 | accuracy 89.34% / 77.40% | lr 0.000803 | 292 s [best]
+epoch 11 | loss 0.2663 | CE 0.2663 / 0.8515 | accuracy 90.19% / 73.00% | lr 0.000761 | 318 s
+epoch 12 | loss 0.2474 | CE 0.2474 / 0.8775 | accuracy 91.08% / 74.20% | lr 0.000717 | 341 s
+epoch 13 | loss 0.2346 | CE 0.2346 / 0.7637 | accuracy 91.41% / 77.40% | lr 0.00067 | 367 s
+epoch 14 | loss 0.2196 | CE 0.2196 / 0.8821 | accuracy 91.98% / 73.40% | lr 0.000623 | 396 s
+epoch 15 | loss 0.2228 | CE 0.2228 / 0.9281 | accuracy 91.75% / 74.40% | lr 0.000574 | 434 s
+epoch 16 | loss 0.2079 | CE 0.2079 / 0.8546 | accuracy 92.56% / 77.00% | lr 0.000526 | 462 s
+epoch 17 | loss 0.1965 | CE 0.1965 / 0.8457 | accuracy 93.19% / 76.00% | lr 0.000477 | 488 s
+epoch 18 | loss 0.1835 | CE 0.1835 / 0.7921 | accuracy 93.23% / 80.00% | lr 0.00043 | 515 s [best]
+epoch 19 | loss 0.1764 | CE 0.1764 / 0.7673 | accuracy 93.58% / 80.60% | lr 0.000383 | 544 s [best]
+epoch 20 | loss 0.1710 | CE 0.1710 / 0.8080 | accuracy 93.86% / 79.00% | lr 0.000339 | 570 s
+epoch 21 | loss 0.1597 | CE 0.1597 / 0.8087 | accuracy 94.33% / 78.60% | lr 0.000297 | 598 s
+epoch 22 | loss 0.1451 | CE 0.1451 / 0.8152 | accuracy 94.62% / 81.00% | lr 0.000259 | 635 s [best]
+epoch 23 | loss 0.1415 | CE 0.1415 / 0.7862 | accuracy 94.92% / 80.20% | lr 0.000223 | 670 s
+epoch 24 | loss 0.1460 | CE 0.1460 / 0.7890 | accuracy 94.81% / 80.00% | lr 0.000192 | 702 s
+epoch 25 | loss 0.1333 | CE 0.1333 / 0.8451 | accuracy 95.29% / 80.60% | lr 0.000164 | 737 s
+epoch 26 | loss 0.1314 | CE 0.1314 / 0.9518 | accuracy 95.22% / 80.00% | lr 0.000142 | 768 s
+epoch 27 | loss 0.1323 | CE 0.1323 / 0.8649 | accuracy 95.33% / 80.60% | lr 0.000124 | 798 s
+epoch 28 | loss 0.1283 | CE 0.1283 / 0.9733 | accuracy 95.56% / 80.00% | lr 0.000111 | 828 s
+epoch 29 | loss 0.1233 | CE 0.1233 / 0.9048 | accuracy 95.61% / 80.40% | lr 0.000103 | 855 s
+epoch 30 | loss 0.1123 | CE 0.1123 / 0.9157 | accuracy 96.13% / 80.40% | lr 0.0001 | 882 s
+q1_both_s2: best epoch 22, validation 81.00%, test 60.20% (error 39.80%)

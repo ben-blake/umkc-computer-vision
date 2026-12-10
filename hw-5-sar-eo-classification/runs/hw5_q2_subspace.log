@@ -1,0 +1,34 @@
+hw5_q2_subspace started 10-Dec-2026 05:02:03
+Q2 training sample: 5610 chips, 561 per class
+SAR   d0 =  16 | validation 1-NN: E 0.610 F 0.448 L 0.584 | class mean: E 0.376 F 0.376 L 0.384
+SAR   d0 =  32 | validation 1-NN: E 0.610 F 0.414 L 0.584 | class mean: E 0.372 F 0.410 L 0.416
+SAR   d0 =  64 | validation 1-NN: E 0.616 F 0.390 L 0.600 | class mean: E 0.386 F 0.408 L 0.426
+SAR   d0 = 128 | validation 1-NN: E 0.610 F 0.348 L 0.580 | class mean: E 0.376 F 0.400 L 0.422
+SAR   d0 = 256 | validation 1-NN: E 0.606 F 0.332 L 0.562 | class mean: E 0.372 F 0.374 L 0.426
+EO    d0 =  16 | validation 1-NN: E 0.754 F 0.698 L 0.754 | class mean: E 0.522 F 0.508 L 0.500
+EO    d0 =  32 | validation 1-NN: E 0.732 F 0.694 L 0.754 | class mean: E 0.558 F 0.580 L 0.576
+EO    d0 =  64 | validation 1-NN: E 0.758 F 0.724 L 0.756 | class mean: E 0.560 F 0.664 L 0.690
+EO    d0 = 128 | validation 1-NN: E 0.770 F 0.722 L 0.782 | class mean: E 0.560 F 0.692 L 0.708
+EO    d0 = 256 | validation 1-NN: E 0.770 F 0.696 L 0.776 | class mean: E 0.560 F 0.706 L 0.718
+joint d0 =  16 | validation 1-NN: E 0.706 F 0.664 L 0.698 | class mean: E 0.570 F 0.546 L 0.604
+joint d0 =  32 | validation 1-NN: E 0.710 F 0.668 L 0.718 | class mean: E 0.574 F 0.612 L 0.618
+joint d0 =  64 | validation 1-NN: E 0.712 F 0.608 L 0.720 | class mean: E 0.574 F 0.630 L 0.642
+joint d0 = 128 | validation 1-NN: E 0.722 F 0.698 L 0.734 | class mean: E 0.578 F 0.716 L 0.692
+joint d0 = 256 | validation 1-NN: E 0.726 F 0.728 L 0.732 | class mean: E 0.576 F 0.712 L 0.700
+SAR   Eigenface     d0 =  64, d =  64, 1-NN       validation 0.616, test 0.542 (error 45.8%)
+SAR   Fisherface    d0 =  16, d =   9, 1-NN       validation 0.448, test 0.430 (error 57.0%)
+SAR   Laplacianface d0 =  64, d =  32, 1-NN       validation 0.600, test 0.500 (error 50.0%)
+EO    Eigenface     d0 = 128, d = 128, 1-NN       validation 0.770, test 0.592 (error 40.8%)
+EO    Fisherface    d0 =  64, d =   9, 1-NN       validation 0.724, test 0.560 (error 44.0%)
+EO    Laplacianface d0 = 128, d =  64, 1-NN       validation 0.782, test 0.602 (error 39.8%)
+joint Eigenface     d0 = 256, d = 256, 1-NN       validation 0.726, test 0.614 (error 38.6%)
+joint Fisherface    d0 = 256, d =   9, 1-NN       validation 0.728, test 0.518 (error 48.2%)
+joint Laplacianface d0 = 128, d =  16, 1-NN       validation 0.734, test 0.568 (error 43.2%)
+joint Eigenface        vs joint Fisherface        69 /  21, p = 3.88e-07
+joint Eigenface        vs joint Laplacianface     50 /  27, p = 0.0117
+joint Fisherface       vs joint Laplacianface     25 /  50, p = 0.00523
+SAR Fisherface         vs EO Fisherface           40 / 105, p = 6.49e-08
+SAR Fisherface         vs joint Fisherface        53 /  97, p = 0.00041
+EO Fisherface          vs joint Fisherface        55 /  34, p = 0.0334
+joint Fisherface on 27775 chips (up to 5000 per class), d0 = 256: test 1-NN 0.542, class mean 0.548
+hw5_q2_subspace finished 10-Dec-2026 05:13:37

@@ -1,0 +1,34 @@
+=== q1_eo_s1 ===
+train 455063, val 500, test 500
+initial validation CE 2.9198, accuracy 9.00%
+epoch  1 | loss 0.9298 | CE 0.9298 / 0.8975 | accuracy 66.36% / 64.20% | lr 0.001 | 20 s [best]
+epoch  2 | loss 0.5854 | CE 0.5854 / 0.8788 | accuracy 77.41% / 69.00% | lr 0.000997 | 42 s [best]
+epoch  3 | loss 0.4870 | CE 0.4870 / 0.6710 | accuracy 81.72% / 72.80% | lr 0.000989 | 63 s [best]
+epoch  4 | loss 0.4209 | CE 0.4209 / 0.7228 | accuracy 84.38% / 72.20% | lr 0.000976 | 84 s
+epoch  5 | loss 0.3635 | CE 0.3635 / 0.8068 | accuracy 86.51% / 73.60% | lr 0.000958 | 108 s [best]
+epoch  6 | loss 0.3344 | CE 0.3344 / 0.7543 | accuracy 87.71% / 76.20% | lr 0.000936 | 132 s [best]
+epoch  7 | loss 0.3017 | CE 0.3017 / 0.7975 | accuracy 89.19% / 74.00% | lr 0.000908 | 153 s
+epoch  8 | loss 0.2837 | CE 0.2837 / 0.6690 | accuracy 89.67% / 79.20% | lr 0.000877 | 177 s [best]
+epoch  9 | loss 0.2530 | CE 0.2530 / 0.8679 | accuracy 90.94% / 73.40% | lr 0.000841 | 201 s
+epoch 10 | loss 0.2420 | CE 0.2420 / 0.8945 | accuracy 91.29% / 74.60% | lr 0.000803 | 221 s
+epoch 11 | loss 0.2375 | CE 0.2375 / 0.7778 | accuracy 91.48% / 76.40% | lr 0.000761 | 249 s
+epoch 12 | loss 0.2189 | CE 0.2189 / 0.7487 | accuracy 92.28% / 76.60% | lr 0.000717 | 271 s
+epoch 13 | loss 0.2055 | CE 0.2055 / 0.7743 | accuracy 92.73% / 76.40% | lr 0.00067 | 293 s
+epoch 14 | loss 0.1888 | CE 0.1888 / 0.9080 | accuracy 93.45% / 74.20% | lr 0.000623 | 316 s
+epoch 15 | loss 0.1854 | CE 0.1854 / 0.9527 | accuracy 93.58% / 73.40% | lr 0.000574 | 341 s
+epoch 16 | loss 0.1812 | CE 0.1812 / 0.8160 | accuracy 93.51% / 78.00% | lr 0.000526 | 368 s
+epoch 17 | loss 0.1653 | CE 0.1653 / 0.7567 | accuracy 94.20% / 77.60% | lr 0.000477 | 394 s
+epoch 18 | loss 0.1575 | CE 0.1575 / 0.8830 | accuracy 94.58% / 75.20% | lr 0.00043 | 419 s
+epoch 19 | loss 0.1546 | CE 0.1546 / 0.7930 | accuracy 94.69% / 76.20% | lr 0.000383 | 442 s
+epoch 20 | loss 0.1437 | CE 0.1437 / 0.7003 | accuracy 95.08% / 77.80% | lr 0.000339 | 468 s
+epoch 21 | loss 0.1372 | CE 0.1372 / 0.8122 | accuracy 95.36% / 78.60% | lr 0.000297 | 502 s
+epoch 22 | loss 0.1329 | CE 0.1329 / 0.9197 | accuracy 95.45% / 77.20% | lr 0.000259 | 530 s
+epoch 23 | loss 0.1239 | CE 0.1239 / 0.9048 | accuracy 95.72% / 75.40% | lr 0.000223 | 561 s
+epoch 24 | loss 0.1170 | CE 0.1170 / 0.9280 | accuracy 95.91% / 76.80% | lr 0.000192 | 589 s
+epoch 25 | loss 0.1188 | CE 0.1188 / 0.9098 | accuracy 95.97% / 77.00% | lr 0.000164 | 616 s
+epoch 26 | loss 0.1089 | CE 0.1089 / 0.9191 | accuracy 96.25% / 76.60% | lr 0.000142 | 651 s
+epoch 27 | loss 0.1056 | CE 0.1056 / 0.8370 | accuracy 96.53% / 78.00% | lr 0.000124 | 678 s
+epoch 28 | loss 0.1017 | CE 0.1017 / 0.8865 | accuracy 96.61% / 77.40% | lr 0.000111 | 703 s
+epoch 29 | loss 0.1058 | CE 0.1058 / 0.9095 | accuracy 96.50% / 76.40% | lr 0.000103 | 735 s
+epoch 30 | loss 0.1014 | CE 0.1014 / 1.0054 | accuracy 96.55% / 76.00% | lr 0.0001 | 765 s
+q1_eo_s1: best epoch 8, validation 79.20%, test 63.80% (error 36.20%)

@@ -1,0 +1,39 @@
+hw5_verify started 10-Dec-2026 12:57:40
+--- data and the common test conditions ---
+456,716 SAR/EO pairs with the class counts of the challenge                    PASS
+SAR 56x56 and EO 32x32 for every pair                                          PASS
+test = the last 50 of every class by (track, image ID), 500 in all             PASS
+validation = the 50 before them, so it never touches the test chips            PASS
+only training chips are ever left out; the test set is untouched               PASS
+test manifest lists exactly the test chips                                     PASS
+val manifest lists exactly the val chips                                       PASS
+20 random pairs reread from the PNG files match hw5_data.mat                   PASS
+chips in one duplicate group are identical                                     PASS
+duplicate groups agree with unique(rows) on 2000 random chips                  PASS
+
+--- network and training recipe ---
+64x64x2 -> 32x32x16 -> 16x16x32 -> 8x8x64 -> 10, as in the course TinyVGG      PASS
+1106458 learnable parameters                                                   PASS
+He init (gain 1 on the last layer) and zero biases, as tinyvgg_nn.m init       PASS
+Adam steps match tinyvgg_nn.m update to 0.0e+00 of the learning rate           PASS
+cosine schedule from 1e-3 at the first epoch to 1e-4 at the last               PASS
+the 8 views are distinct and closed under composition (the group D4)           PASS
+a view moves both channels together                                            PASS
+
+--- Q3: kd-tree, triplet loss, joint vector ---
+kd-tree: 2^depth leaves of equal size (within depth), reproduced by getKDTreeLeaf PASS
+the root splits the largest-variance dimension at its median                   PASS
+batch-hard triplet loss equals a brute-force loop over 200 minibatches         PASS
+joint vector: SAR and EO blocks zero-mean with unit length                     PASS
+every appearance label belongs to its chip's class                             PASS
+the shuffled control keeps every leaf's size                                   PASS
+the joint PCA directions are orthonormal                                       PASS
+
+--- Q2: subspace models ---
+Q2 confusion matrices hold 500 chips and reproduce the accuracies              PASS
+Fisherface: the 9 directions solve Sb a = lambda Sw a on the joint vectors     PASS
+
+--- results reproduce ---
+24 runs: predictions, accuracies and disjoint training sets reproduce          PASS
+Q1 confusion matrices: 500 test chips, 50 per class                            PASS
+hw5_verify finished 10-Dec-2026 12:58:28

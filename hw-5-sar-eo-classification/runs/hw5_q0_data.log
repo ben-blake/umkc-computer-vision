@@ -1,0 +1,29 @@
+hw5_q0_data started 10-Dec-2026 00:23:12
+456716 SAR and 456716 EO training chips in the archive
+class  chips    tracks
+    0   363951    2390
+    1    43365     193
+    2    24143      91
+    3    16882      47
+    4     3137       5
+    5     2074       3
+    6      956       2
+    7      853       2
+    8      694       1
+    9      661       2
+train 455716, val 500, test 500
+read 456716 SAR/EO pairs in 321 s
+SAR chip size 48:      1 chips
+SAR chip size 54:     12 chips
+SAR chip size 55:      3 chips
+SAR chip size 56: 369928 chips
+SAR chip size 57:  38446 chips
+SAR chip size 58:  43819 chips
+SAR chip size 59:   4506 chips
+SAR chip size 60:      1 chips
+near-constant SAR chips 538, SAR chips identical to one of another class 654
+left out of training 653; SAR/EO pairs identical under two track IDs: 292 groups
+test manifest sha256 72ca1262f02b25c6506e4170d08274ecc9925ffaa38bc6c665effa25e47d4f3a
+val manifest sha256 ed9603d43f1808e3e48091d94b2af1a3a4ffb0e9efea027fa8e27484776a0442
+saved /Users/ben/Developer/MATLAB/hw-5-sar-eo-classification/hw5_data.mat
+hw5_q0_data finished 10-Dec-2026 00:30:11

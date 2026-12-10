@@ -1,0 +1,37 @@
+=== q1_both_purged_s0 ===
+class 6 has no training chips outside the held-out tracks; not purged
+class 8 has no training chips outside the held-out tracks; not purged
+purge leaves out 2370 training chips of held-out tracks
+train 452693, val 500, test 500
+initial validation CE 3.3620, accuracy 10.00%
+epoch  1 | loss 0.9755 | CE 0.9755 / 3.4342 | accuracy 64.91% / 40.60% | lr 0.001 | 27 s [best]
+epoch  2 | loss 0.5946 | CE 0.5946 / 4.1201 | accuracy 76.31% / 35.40% | lr 0.000997 | 54 s
+epoch  3 | loss 0.4940 | CE 0.4940 / 4.4012 | accuracy 81.02% / 32.60% | lr 0.000989 | 79 s
+epoch  4 | loss 0.4292 | CE 0.4292 / 4.2345 | accuracy 83.50% / 35.20% | lr 0.000976 | 108 s
+epoch  5 | loss 0.3807 | CE 0.3807 / 4.6331 | accuracy 85.19% / 36.20% | lr 0.000958 | 132 s
+epoch  6 | loss 0.3351 | CE 0.3351 / 4.0707 | accuracy 87.26% / 40.00% | lr 0.000936 | 160 s
+epoch  7 | loss 0.3178 | CE 0.3178 / 4.8662 | accuracy 88.11% / 35.80% | lr 0.000908 | 187 s
+epoch  8 | loss 0.2849 | CE 0.2849 / 4.7782 | accuracy 89.38% / 35.80% | lr 0.000877 | 216 s
+epoch  9 | loss 0.2639 | CE 0.2639 / 4.5323 | accuracy 90.11% / 38.00% | lr 0.000841 | 243 s
+epoch 10 | loss 0.2518 | CE 0.2518 / 4.6838 | accuracy 90.80% / 35.60% | lr 0.000803 | 268 s
+epoch 11 | loss 0.2421 | CE 0.2421 / 4.8925 | accuracy 90.82% / 37.20% | lr 0.000761 | 294 s
+epoch 12 | loss 0.2241 | CE 0.2241 / 4.9283 | accuracy 91.74% / 38.20% | lr 0.000717 | 318 s
+epoch 13 | loss 0.2059 | CE 0.2059 / 5.1842 | accuracy 92.67% / 37.20% | lr 0.00067 | 345 s
+epoch 14 | loss 0.2015 | CE 0.2015 / 5.1574 | accuracy 92.67% / 41.00% | lr 0.000623 | 372 s [best]
+epoch 15 | loss 0.1940 | CE 0.1940 / 6.1438 | accuracy 92.87% / 35.00% | lr 0.000574 | 404 s
+epoch 16 | loss 0.1812 | CE 0.1812 / 5.1864 | accuracy 93.78% / 37.20% | lr 0.000526 | 431 s
+epoch 17 | loss 0.1706 | CE 0.1706 / 6.2842 | accuracy 93.80% / 38.00% | lr 0.000477 | 456 s
+epoch 18 | loss 0.1650 | CE 0.1650 / 6.5191 | accuracy 94.00% / 37.40% | lr 0.00043 | 485 s
+epoch 19 | loss 0.1528 | CE 0.1528 / 6.0063 | accuracy 94.56% / 37.40% | lr 0.000383 | 514 s
+epoch 20 | loss 0.1560 | CE 0.1560 / 6.2922 | accuracy 94.53% / 37.40% | lr 0.000339 | 543 s
+epoch 21 | loss 0.1388 | CE 0.1388 / 6.3007 | accuracy 95.12% / 39.60% | lr 0.000297 | 572 s
+epoch 22 | loss 0.1374 | CE 0.1374 / 6.9556 | accuracy 95.15% / 38.60% | lr 0.000259 | 600 s
+epoch 23 | loss 0.1278 | CE 0.1278 / 6.3590 | accuracy 95.44% / 41.20% | lr 0.000223 | 628 s [best]
+epoch 24 | loss 0.1246 | CE 0.1246 / 6.3347 | accuracy 95.58% / 40.60% | lr 0.000192 | 654 s
+epoch 25 | loss 0.1221 | CE 0.1221 / 6.7258 | accuracy 95.66% / 39.40% | lr 0.000164 | 680 s
+epoch 26 | loss 0.1149 | CE 0.1149 / 7.0843 | accuracy 96.14% / 39.40% | lr 0.000142 | 706 s
+epoch 27 | loss 0.1156 | CE 0.1156 / 7.1853 | accuracy 96.11% / 40.40% | lr 0.000124 | 733 s
+epoch 28 | loss 0.1129 | CE 0.1129 / 7.2675 | accuracy 96.02% / 40.40% | lr 0.000111 | 761 s
+epoch 29 | loss 0.1093 | CE 0.1093 / 7.3506 | accuracy 96.41% / 39.00% | lr 0.000103 | 788 s
+epoch 30 | loss 0.1068 | CE 0.1068 / 7.2665 | accuracy 96.33% / 39.80% | lr 0.0001 | 814 s
+q1_both_purged_s0: best epoch 23, validation 41.20%, test 31.80% (error 68.20%)

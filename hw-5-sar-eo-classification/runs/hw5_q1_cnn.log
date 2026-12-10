@@ -1,0 +1,42 @@
+hw5_q1_cnn started 10-Dec-2026 05:39:08
+SAR+EO test accuracy [65.2 62.8 60.2], mean 62.73% +- 2.50; validation [78.4 76.6 81]; best epochs [8 11 22]
+SAR    test accuracy [51 41.8 51.6], mean 48.13% +- 5.49; validation [58.8 61.4 59.8]; best epochs [24 11 14]
+EO     test accuracy [61.8 63.8 64.6], mean 63.40% +- 1.44; validation [80 79.2 80]; best epochs [22 8 26]
+ensemble of the three seeds, test accuracy: SAR+EO 63.2%, SAR 51.8%, EO 63.8%
+SAR+EO seed 0: test error 34.8% (95% CI 30.6-39.2%), last-epoch network 64.0% accuracy
+SAR    seed 0: test error 49.0% (95% CI 44.5-53.5%), last-epoch network 49.4% accuracy
+EO     seed 0: test error 38.2% (95% CI 33.9-42.6%), last-epoch network 61.8% accuracy
+per-class test accuracy (%), seed 0:
+class                       SAR+EO     SAR      EO
+0 sedan                         80      44      78
+1 SUV                           26      14       6
+2 pickup truck                  18      14       6
+3 van                           96      56      96
+4 box truck                    100      86     100
+5 motorcycle                    98      92      98
+6 flatbed truck                  2       2       0
+7 bus                          100      94     100
+8 pickup truck w/ trailer       98      96      98
+9 flatbed truck w/ trailer      34      12      36
+         <strong>pair</strong>          <strong>onlyA</strong>    <strong>onlyB</strong>        <strong>p</strong>           <strong>pHolm</strong>   
+    <strong>_______________</strong>    <strong>_____</strong>    <strong>_____</strong>    <strong>__________</strong>    <strong>__________</strong>
+
+    "SAR+EO vs SAR"     92       21      8.6933e-12     2.608e-11
+    "SAR+EO vs EO"      28       11       0.0094753     0.0094753
+    "SAR vs EO"         23       77      5.5136e-08    1.1027e-07
+
+natural sampling: test 54.4% (validation 62.2%), logit-adjusted 60.8% (73.6%); balanced seed 0 65.2%; McNemar 67/13 p = 6.42e-10
+natural sampling per-class test accuracy (%): [98 2 0 80 86 88 0 100 74 16]
+track-balanced sampling: test 64.2% (validation 77.8%) against 65.2% class-balanced; McNemar 25/20 p = 0.551
+track-balanced per-class test accuracy (%): [82 24 22 84 100 98 0 100 98 34]
+test chips whose track has training chips: 300 of 500; accuracy 87.7% on those, 31.5% on the rest
+test tracks per class: [13 6 2 1 1 1 1 1 1 1]
+  image-ID gap (0, 10]:   0 chips, accuracy NaN%
+  image-ID gap (10, 100]:   0 chips, accuracy NaN%
+  image-ID gap (100, 1000]: 299 chips, accuracy 87.6%
+  image-ID gap (1000, Inf]:   1 chips, accuracy 100.0%
+  no training frame of the track: 200 chips, accuracy 31.5%
+purged held-out tracks (452693 training chips): 9-class test accuracy 24.4% against 61.6%, McNemar 181/14 p = 3.53e-38
+purged per-class test accuracy (%): [82 22 0 14 0 2 0 100 98 0]
+SAR from the EO network: test 49.0% (validation 56.6%), from scratch 51.0% (58.8%); McNemar 52/42 p = 0.353
+hw5_q1_cnn finished 10-Dec-2026 05:40:34

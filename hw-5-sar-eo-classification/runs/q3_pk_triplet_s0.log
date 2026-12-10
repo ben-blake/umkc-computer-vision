@@ -1,0 +1,34 @@
+=== q3_pk_triplet_s0 ===
+train 455063, val 500, test 500
+initial validation CE 3.3588, accuracy 10.00%
+epoch  1 | loss 1.1348 | CE 1.0952 / 0.8106 | accuracy 60.93% / 69.40% | lr 0.001 | 23 s [best]
+epoch  2 | loss 0.7290 | CE 0.6368 / 0.7982 | accuracy 75.38% / 67.80% | lr 0.000997 | 47 s
+epoch  3 | loss 0.6299 | CE 0.5166 / 0.9371 | accuracy 79.93% / 63.20% | lr 0.000989 | 71 s
+epoch  4 | loss 0.5568 | CE 0.4474 / 0.8667 | accuracy 82.83% / 65.00% | lr 0.000976 | 95 s
+epoch  5 | loss 0.4969 | CE 0.3904 / 0.8800 | accuracy 85.37% / 68.60% | lr 0.000958 | 118 s
+epoch  6 | loss 0.4601 | CE 0.3552 / 0.9445 | accuracy 86.76% / 65.60% | lr 0.000936 | 142 s
+epoch  7 | loss 0.4324 | CE 0.3297 / 0.8593 | accuracy 87.59% / 71.00% | lr 0.000908 | 167 s [best]
+epoch  8 | loss 0.4060 | CE 0.3044 / 0.8980 | accuracy 88.85% / 69.80% | lr 0.000877 | 190 s
+epoch  9 | loss 0.3781 | CE 0.2790 / 0.9276 | accuracy 89.60% / 70.40% | lr 0.000841 | 215 s
+epoch 10 | loss 0.3647 | CE 0.2671 / 0.8366 | accuracy 90.17% / 72.20% | lr 0.000803 | 239 s [best]
+epoch 11 | loss 0.3467 | CE 0.2512 / 0.7614 | accuracy 90.82% / 74.80% | lr 0.000761 | 263 s [best]
+epoch 12 | loss 0.3347 | CE 0.2411 / 0.7054 | accuracy 91.10% / 76.60% | lr 0.000717 | 287 s [best]
+epoch 13 | loss 0.3131 | CE 0.2218 / 0.9299 | accuracy 92.03% / 72.40% | lr 0.00067 | 313 s
+epoch 14 | loss 0.2898 | CE 0.2010 / 0.8761 | accuracy 92.72% / 74.00% | lr 0.000623 | 337 s
+epoch 15 | loss 0.2852 | CE 0.1966 / 0.8500 | accuracy 92.89% / 73.80% | lr 0.000574 | 361 s
+epoch 16 | loss 0.2781 | CE 0.1911 / 0.8508 | accuracy 93.16% / 75.20% | lr 0.000526 | 386 s
+epoch 17 | loss 0.2671 | CE 0.1806 / 0.8544 | accuracy 93.53% / 76.00% | lr 0.000477 | 412 s
+epoch 18 | loss 0.2504 | CE 0.1656 / 0.8801 | accuracy 93.95% / 75.40% | lr 0.00043 | 438 s
+epoch 19 | loss 0.2531 | CE 0.1703 / 0.8472 | accuracy 93.83% / 74.00% | lr 0.000383 | 464 s
+epoch 20 | loss 0.2437 | CE 0.1625 / 0.9212 | accuracy 94.13% / 74.40% | lr 0.000339 | 490 s
+epoch 21 | loss 0.2266 | CE 0.1477 / 0.9587 | accuracy 94.80% / 74.40% | lr 0.000297 | 516 s
+epoch 22 | loss 0.2128 | CE 0.1342 / 0.9362 | accuracy 95.28% / 76.60% | lr 0.000259 | 542 s
+epoch 23 | loss 0.2142 | CE 0.1371 / 0.9467 | accuracy 95.05% / 75.00% | lr 0.000223 | 569 s
+epoch 24 | loss 0.2022 | CE 0.1272 / 0.9977 | accuracy 95.61% / 74.80% | lr 0.000192 | 595 s
+epoch 25 | loss 0.2005 | CE 0.1255 / 0.9324 | accuracy 95.60% / 75.60% | lr 0.000164 | 622 s
+epoch 26 | loss 0.1895 | CE 0.1158 / 1.0130 | accuracy 95.91% / 74.20% | lr 0.000142 | 648 s
+epoch 27 | loss 0.1934 | CE 0.1193 / 0.9971 | accuracy 96.02% / 74.20% | lr 0.000124 | 674 s
+epoch 28 | loss 0.1876 | CE 0.1144 / 0.9852 | accuracy 96.00% / 75.20% | lr 0.000111 | 701 s
+epoch 29 | loss 0.1845 | CE 0.1113 / 0.9267 | accuracy 96.15% / 76.00% | lr 0.000103 | 727 s
+epoch 30 | loss 0.1781 | CE 0.1069 / 0.9125 | accuracy 96.38% / 77.00% | lr 0.0001 | 753 s [best]
+q3_pk_triplet_s0: best epoch 30, validation 77.00%, test 64.40% (error 35.60%)
