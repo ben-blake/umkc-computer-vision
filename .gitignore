@@ -30,3 +30,13 @@ octave-workspace
 # assignment needs are in hw4_faces.mat.
 /hw4-subspace-methods/self/
 /hw4-subspace-methods/hw4-report (original backup).docx
+
+# HW5 SAR/EO data. track2.zip is the 1.5 GB challenge download; its 913k
+# chips are extracted outside the repo (cfg.dataDir) and hw5_q0_data
+# rebuilds hw5_data.mat from them.
+# runs/*.mat holds the trained networks; the run logs are kept.
+/hw-5-sar-eo-classification/track2.zip
+/hw-5-sar-eo-classification/hw5_data.mat
+/hw-5-sar-eo-classification/runs/*.mat
+/hw-5-sar-eo-classification/hw5.sar-eo-classification (original backup).docx
+/hw-5-sar-eo-classification/.build/
