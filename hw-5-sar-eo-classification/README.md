@@ -58,7 +58,7 @@ Five things came out of it:
 | `hw5_q3_triplet.m` | Q3 figures and numbers |
 | **Checks** | |
 | `hw5_verify.m` | checks the split, the network and training step against the course code, the kd-tree and triplet loss against brute force, the subspace models, and that the saved results reproduce |
-| `colab/hw5_torch.py`, `colab/hw5_colab.py` | the PyTorch port and the five-seed runs on Colab |
+| `colab/hw5_torch.py`, `colab/hw5_colab.py`, `colab/requirements.txt` | the PyTorch port, the five-seed runs on Colab, and the package versions they used |
 | `colab/hw5_port_reference.m` | reference numbers the port must match |
 | `colab/hw5_colab_log.txt`, `colab/hw5_colab_summary.py` | the five-seed Colab output, and the means, SDs and paired t-tests computed from it |
 | `tinyvgg/` | the course TinyVGG code that the network and training recipe follow and that `hw5_verify` checks against |
@@ -72,7 +72,7 @@ Five things came out of it:
 
 ## Running it
 
-`cd` into this folder in MATLAB with `track2.zip` in it. The data are extracted to `~/Data/hw5-sar-eo-track2`, outside the repository, because MATLAB's file browser and Git integration stall on 913,000 files.
+`cd` into this folder in MATLAB with `track2.zip` in it; the challenge download link is in the assignment and in `colab/hw5_colab.py`. `hw5_q0_data` calls the `unzip` and `shasum` command-line tools, which macOS and Linux have. The data are extracted to `~/Data/hw5-sar-eo-track2`, outside the repository, because MATLAB's file browser and Git integration stall on 913,000 files.
 
 ```matlab
 >> hw5_q0_data                          % about 7 minutes in a batch job with 3 workers
@@ -89,6 +89,8 @@ The long steps were run as batch jobs, for example `batch(parcluster("Processes"
 ```matlab
 >> hw5_verify
 ```
+
+The five-seed runs need a GPU. On Colab, upload `colab/hw5_torch.py` and `colab/hw5_colab.py` to a GPU runtime, install `colab/requirements.txt` if the versions differ, and run `python hw5_colab.py`; it downloads `track2.zip` itself and prints a result line per run, about two and a half hours on a T4. `python hw5_colab_summary.py hw5_colab_log.txt` turns those lines into the means, standard deviations and paired t-tests of the report.
 
 ## AI Use Disclosure
 
